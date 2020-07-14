@@ -24,7 +24,9 @@
 
 ## 3. 한글 폰트 설치
 
-https://drive.google.com/open?id=1p5-dwCDev3fmMXCLhHWCoEGsSVs3yWRM
+Windows : https://drive.google.com/open?id=1p5-dwCDev3fmMXCLhHWCoEGsSVs3yWRM
+
+Linux : https://drive.google.com/file/d/1fX8YzhYp6hE-hTv4jPh_Yf8_U2WVfQXV
 
 위 링크에서 한글 폰트 파일을 다운로드한 뒤 `게임 설치폴더\Kingmaker_Data` 폴더에 덮어씌우면 한글 폰트가 설치됩니다.
 
@@ -38,7 +40,7 @@ https://drive.google.com/open?id=1p5-dwCDev3fmMXCLhHWCoEGsSVs3yWRM
 
 ![Language](https://user-images.githubusercontent.com/11464653/86552888-41dfdd80-bf84-11ea-842e-bcf60dca1067.png)
 
-2. 언어 선택 메뉴에서 맨 밑의 중국어를 선택합니다.
+2. 언어 선택 메뉴에서 맨 밑의 중국어를 선택합니다. 한글 폰트 설치시 ㅁㅁㅁㅁ으로 표시됩니다.
 
 ![Alert](https://user-images.githubusercontent.com/11464653/86552949-5f14ac00-bf84-11ea-81d6-abd285ca28c4.png)
 
