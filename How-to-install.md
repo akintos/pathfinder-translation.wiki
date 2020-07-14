@@ -28,6 +28,8 @@ Windows : https://drive.google.com/open?id=1p5-dwCDev3fmMXCLhHWCoEGsSVs3yWRM
 
 Linux : https://drive.google.com/file/d/1fX8YzhYp6hE-hTv4jPh_Yf8_U2WVfQXV
 
+Mac : https://drive.google.com/file/d/17Z7Ewmfuh10jqsIqLrGmsdTIU5wzOx6O
+
 위 링크에서 한글 폰트 파일을 다운로드한 뒤 `게임 설치폴더\Kingmaker_Data` 폴더에 덮어씌우면 한글 폰트가 설치됩니다.
 
 위 파일은 패스파인더: 킹메이커 **2.0.8** 버전을 기반으로 제작되었으며, 게임이 업데이트 될 경우 작동하지 않을 확률이 높습니다.
