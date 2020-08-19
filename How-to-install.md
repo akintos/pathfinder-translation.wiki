@@ -20,19 +20,17 @@
 
 `게임 설치폴더\Kingmaker_Data\StreamingAssets\Localization` 폴더로 이동합니다.
 
-다운받은 언어파일의 압축을 풀어서 나온 `zhCN.json` 파일을 위 폴더에 덮어씌웁니다. 이 작업은 게임의 중국어 언어파일을 한국어 파일로 교체합니다.
+다운받은 언어파일의 압축을 풀어서 나온 json 파일들을 위 폴더에 덮어씌웁니다. 이 작업은 게임의 중국어 언어파일을 한국어 파일로 교체합니다.
 
 ## 3. 한글 폰트 설치
 
-Windows : https://drive.google.com/open?id=1p5-dwCDev3fmMXCLhHWCoEGsSVs3yWRM
+Windows : https://drive.google.com/file/d/1nEOEVFP5-FLGoomwYRDCyzQVttns83wP
 
-Linux : https://drive.google.com/file/d/1fX8YzhYp6hE-hTv4jPh_Yf8_U2WVfQXV
-
-Mac : https://drive.google.com/file/d/17Z7Ewmfuh10jqsIqLrGmsdTIU5wzOx6O
+> 리눅스와 맥은 `Data` 폴더에서 `sharedassets0.assets` 파일을 보내주시면 패치된 폰트 애셋 파일을 제작해 드립니다.
 
 위 링크에서 한글 폰트 파일을 다운로드한 뒤 `게임 설치폴더\Kingmaker_Data` 폴더에 덮어씌우면 한글 폰트가 설치됩니다.
 
-위 파일은 패스파인더: 킹메이커 **2.0.8** 버전을 기반으로 제작되었으며, 게임이 업데이트 될 경우 작동하지 않을 확률이 높습니다.
+위 파일은 패스파인더: 킹메이커 **2.1.0** 버전을 기반으로 제작되었으며, 게임이 업데이트 될 경우 작동하지 않을 확률이 높습니다.
 
 ## 4. 게임 내 설정에서 언어를 중국어로 변경
 
