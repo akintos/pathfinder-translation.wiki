@@ -24,15 +24,24 @@
 
 ## 3. 한글 폰트 설치
 
-Windows : https://drive.google.com/file/d/1nEOEVFP5-FLGoomwYRDCyzQVttns83wP
+### 폰트 파일 ( 버전 `2.1.0i` )
 
-Linux : https://drive.google.com/file/d/1J3ORX1WkX1HnX3K4eGIspEyz1hjr8e0a
+Windows : https://drive.google.com/file/d/1ftuNUG0BOrbSxlcD3QLW3lWEQRtrlqN7/view
 
-> 맥은 `Data` 폴더에 있는 `sharedassets0.assets` 파일을 보내주시면 패치된 폰트 애셋 파일을 제작해 드립니다.
+> 위 목록에 없는 OS는 `Data` 폴더에 있는 `sharedassets0.assets` 파일을 보내주시면 패치된 폰트 애셋 파일을 제작해 드립니다.
 
 위 링크에서 한글 폰트 파일을 다운로드한 뒤 `게임 설치폴더\Kingmaker_Data` 폴더에 덮어씌우면 한글 폰트가 설치됩니다.
 
-위 파일은 패스파인더: 킹메이커 **2.1.0** 버전을 기반으로 제작되었으며, 게임이 업데이트 될 경우 작동하지 않을 확률이 높습니다.
+위 파일은 패스파인더: 킹메이커 **`2.1.0i`** 버전을 기반으로 제작되었으며, 게임이 업데이트 될 경우 작동하지 않을 확률이 높습니다.
+
+### 폰트 패치 도구
+
+위 폰트 파일이 게임 버전과 맞지 않을 경우 아래의 폰트 패치 도구를 사용해 볼 수 있습니다.
+
+프로그램은 윈도우에서만 실행되지만, 타 OS의 파일도 패치할 수 있습니다.
+
+[다운로드](https://drive.google.com/file/d/1ShEwEinal8m19J03svc2y6koJ0SErfsI/view)
+
 
 ## 4. 게임 내 설정에서 언어를 중국어로 변경
 
