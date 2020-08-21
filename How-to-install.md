@@ -26,7 +26,9 @@
 
 Windows : https://drive.google.com/file/d/1nEOEVFP5-FLGoomwYRDCyzQVttns83wP
 
-> 리눅스와 맥은 `Data` 폴더에서 `sharedassets0.assets` 파일을 보내주시면 패치된 폰트 애셋 파일을 제작해 드립니다.
+Linux : https://drive.google.com/file/d/1J3ORX1WkX1HnX3K4eGIspEyz1hjr8e0a
+
+> 맥은 `Data` 폴더에 있는 `sharedassets0.assets` 파일을 보내주시면 패치된 폰트 애셋 파일을 제작해 드립니다.
 
 위 링크에서 한글 폰트 파일을 다운로드한 뒤 `게임 설치폴더\Kingmaker_Data` 폴더에 덮어씌우면 한글 폰트가 설치됩니다.
 
