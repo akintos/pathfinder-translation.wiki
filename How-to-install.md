@@ -40,7 +40,7 @@ Windows : https://drive.google.com/file/d/1ftuNUG0BOrbSxlcD3QLW3lWEQRtrlqN7/view
 
 프로그램은 윈도우에서만 실행되지만, 타 OS의 파일도 패치할 수 있습니다.
 
-[다운로드](https://drive.google.com/file/d/1ShEwEinal8m19J03svc2y6koJ0SErfsI/view)
+[다운로드](https://mega.nz/file/1owmESyB#qX55j1hiLppjlMRXogKH5O8l-I_JcSZHB1wpkH8YvmM)
 
 
 ## 4. 게임 내 설정에서 언어를 중국어로 변경
