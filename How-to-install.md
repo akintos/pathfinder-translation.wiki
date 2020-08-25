@@ -36,7 +36,9 @@ Windows : https://drive.google.com/file/d/1ftuNUG0BOrbSxlcD3QLW3lWEQRtrlqN7/view
 
 ### 폰트 패치 도구
 
-위 폰트 파일이 게임 버전과 맞지 않을 경우 아래의 폰트 패치 도구를 사용해 볼 수 있습니다.
+위 폰트 파일이 게임 버전과 맞지 않을 경우 아래의 폰트 패치 도구를 사용해 보시기 바랍니다.
+
+반드시 폰트 파일을 설치하지 않은 순정 상태에서 패치해야 합니다. 이미 폰트 파일을 설치했다면, [무결성 검사](https://steamcommunity.com/sharedfiles/filedetails/?id=1183046719)를 실행해서 원본 파일을 복구할 수 있습니다.
 
 프로그램은 윈도우에서만 실행되지만, 타 OS의 파일도 패치할 수 있습니다.
 
